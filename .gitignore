@@ -5,3 +5,7 @@ __pycache__/
 .ipynb_checkpoints/
 .env
 .DS_Store
+data/pan-pc-11/
+data/downloads/
+data/uploads/
+data/results/
